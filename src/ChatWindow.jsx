@@ -58,7 +58,7 @@ function ChatWindow() {
     return (<div className='chatWindow'>
         <div className='navbar'>
             <span>
-                MyGpt <i className="fa-solid fa-angle-down"></i>
+                Chat <i className="fa-solid fa-angle-down"></i>
             </span>
             <div className="UserDiv" onClick={handleProfileClick}><span className='userDivIcon'><i className="fa-solid fa-user"></i></span></div>
 
